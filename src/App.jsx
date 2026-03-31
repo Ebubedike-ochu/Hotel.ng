@@ -1,3 +1,4 @@
+import '@fortawesome/fontawesome-free/css/all.min.css';
 import Header from "./Header"
 import './App.css'
 import SectionTwo from "./SectionTwo";
